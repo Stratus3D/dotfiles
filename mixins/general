@@ -65,3 +65,7 @@ export ASDF_GOLANG_MOD_VERSION_ENABLED=false
 
 # Elixir 1.19 option for compiling dependencies in parallel
 export MIX_OS_DEPS_COMPILE_PARTITION_COUNT=4
+
+# Instruct GPG agent which terminal window to display the password prompt.
+# Always the current window.
+export GPG_TTY=$(tty)

@@ -126,6 +126,9 @@ symlink "$dotfiles/tmuxinator/default.yml" "$HOME/.tmuxinator/default.yml"
 # Symlink the .erlang file
 symlink "$dotfiles/erlang/erlang" "$HOME/.erlang"
 
+# Use symlink gpg-agent.conf to location gpg reads
+symlink "$dotfiles/gpg-agent.conf" "$HOME/.gnupg/gpg-agent.conf"
+
 # Symlink all the executable scripts in scripts/tools to the bin directory
 create_or_replace_symlinks "$dotfiles/scripts/tools" "$HOME/bin"
 

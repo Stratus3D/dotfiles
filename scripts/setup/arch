@@ -126,6 +126,9 @@ install_or_upgrade gnupg
 install_or_upgrade pass
 install_or_upgrade pass-otp
 
+# For working with JWT tokens on the command line
+install_or_upgrade step-cli
+
 # SSL testing utility tool
 install_or_upgrade testssl
 

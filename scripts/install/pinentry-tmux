@@ -14,7 +14,7 @@ error_exit() {
 # https://github.com/eth-p/pinentry-tmux
 GIT_REPO="git@github.com:Stratus3D/pinentry-tmux.git"
 
-TEMP_DIR="$(mktemp -dt "$(basename $0).XXXXXX")"
+TEMP_DIR="$(mktemp -dt "$(basename "$0").XXXXXX")"
 echo "Created temp directory $TEMP_DIR"
 cd "$TEMP_DIR"
 

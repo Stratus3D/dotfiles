@@ -26,9 +26,9 @@ brew install Caskroom/cask/qt-creator
 brew cask install qt-creator
 
 # Create temp directory for the build
-TEMP_DIR=$(mktemp -dt "$(basename $0).XXXXXX")
+TEMP_DIR=$(mktemp -dt "$(basename "$0").XXXXXX")
 echo "Created temp directory $TEMP_DIR"
-cd $TEMP_DIR
+cd "$TEMP_DIR"
 
 # Download zeal
 git clone https://github.com/zealdocs/zeal.git
@@ -59,7 +59,7 @@ make
 cp -r bin/Zeal.app /Applications
 
 # Remove temp directory
-rm -rf $TEMP_DIR
+rm -rf "$TEMP_DIR"
 
 cat <<EOF
 

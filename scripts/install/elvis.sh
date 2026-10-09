@@ -17,11 +17,11 @@ ELVIS_TAG='0.3.2'
 ELVIS_REPO_DIR=elvis
 
 # Create temp directory
-TEMP_DIR=$(mktemp -dt "$(basename $0).XXXXXX")
+TEMP_DIR="$(mktemp -dt "$(basename "$0").XXXXXX")"
 echo "Created temp directory $TEMP_DIR"
 
 # Build elvis in a temp directory
-cd $TEMP_DIR
+cd "$TEMP_DIR"
 echo "Downloading and building elvis..."
 git clone $ELVIS_REPO --branch $ELVIS_TAG
 cd $ELVIS_REPO_DIR
@@ -29,9 +29,9 @@ rebar3 compile
 rebar3 escriptize
 
 # Place elvis on the path
-mv _build/default/bin/elvis $BIN_DIR
+mv _build/default/bin/elvis "$BIN_DIR"
 
 # Remove temp directory
-rm -rf $TEMP_DIR
+rm -rf "$TEMP_DIR"
 
 echo "Elvis installation complete"

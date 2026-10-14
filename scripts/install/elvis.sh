@@ -13,7 +13,7 @@ IFS=$'\t\n' # Stricter IFS settings
 # Variables
 BIN_DIR=$HOME/bin/
 ELVIS_REPO='https://github.com/inaka/elvis.git'
-ELVIS_TAG='0.3.2'
+ELVIS_TAG='6.0.0'
 ELVIS_REPO_DIR=elvis
 
 # Create temp directory

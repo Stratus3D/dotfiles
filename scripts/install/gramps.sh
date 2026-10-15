@@ -17,9 +17,9 @@ set -euo pipefail
 IFS=$'\t\n' # Stricter IFS settings
 
 # Create temp directory for the download
-TEMP_DIR=$(mktemp -dt "$(basename $0).XXXXXX")
+TEMP_DIR=$(mktemp -dt "$(basename "$0").XXXXXX")
 echo "Created temp directory $TEMP_DIR"
-cd $TEMP_DIR
+cd "$TEMP_DIR"
 
 filename="gramps_5.0.1-1_all.deb"
 
@@ -30,4 +30,4 @@ curl -L https://github.com/gramps-project/gramps/releases/download/v5.0.1/gramps
 sudo dpkg -i $filename
 
 # Remove temp directory
-rm -rf $TEMP_DIR
+rm -rf "$TEMP_DIR"

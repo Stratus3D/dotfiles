@@ -9,21 +9,21 @@
 # http://redsymbol.net/articles/unofficial-bash-strict-mode/
 set -euo pipefail
 IFS=$'\t\n' # Stricter IFS settings
-ORIGINAL_IFS=$IFS
+#ORIGINAL_IFS=$IFS
 
 OBSERVER_CLI_LIB_DIR="$ERL_LIBS/observer_cli"
 BIN_DIR="$HOME/bin"
 
 echo "Building the observer_cli Erlang library"
 
-cd $ERL_LIBS
+cd "$ERL_LIBS"
 
 if [ -d "$OBSERVER_CLI_LIB_DIR" ]; then
     echo "Directory $OBSERVER_CLI_LIB_DIR already exists. Unable to install observer_cli"
     exit 1
 else
-    git clone git@github.com:zhongwencool/observer_cli.git $OBSERVER_CLI_LIB_DIR
-    cd $OBSERVER_CLI_LIB_DIR
+    git clone git@github.com:zhongwencool/observer_cli.git "$OBSERVER_CLI_LIB_DIR"
+    cd "$OBSERVER_CLI_LIB_DIR"
 
     # Generate an escript
     rebar3 escriptize

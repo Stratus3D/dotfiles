@@ -17,9 +17,9 @@ IFS=$'\t\n' # Stricter IFS settings
 st_patch_dir="$(realpath "$(dirname -- "${BASH_SOURCE[0]}")/st")"
 
 # Create temp directory for the build
-TEMP_DIR=$(mktemp -dt "$(basename $0).XXXXXX")
+TEMP_DIR=$(mktemp -dt "$(basename "$0").XXXXXX")
 echo "Created temp directory $TEMP_DIR"
-cd $TEMP_DIR
+cd "$TEMP_DIR"
 
 echo "Working in $TEMP_DIR"
 
@@ -53,7 +53,7 @@ make clean
 make
 
 # Copy st binary into place
-cp st $HOME/bin/st
+cp st "$HOME/bin/st"
 
 # Remove temp dir
-rm -rf $TEMP_DIR
+rm -rf "$TEMP_DIR"

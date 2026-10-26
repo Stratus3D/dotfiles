@@ -29,7 +29,7 @@ fi
 
 # Download app image
 cd "$INSTALL_DIR"
-curl -Ls https://github.com/vial-kb/vial-gui/releases/download/v0.7/Vial-v0.7-x86_64.AppImage --output "$(basename $APP_IMAGE)"
+curl -Ls https://github.com/vial-kb/vial-gui/releases/download/v0.7/Vial-v0.7-x86_64.AppImage --output "$(basename "$APP_IMAGE")"
 
 # Make executable
 chmod a+x "$APP_IMAGE"

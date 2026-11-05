@@ -68,4 +68,5 @@ export MIX_OS_DEPS_COMPILE_PARTITION_COUNT=4
 
 # Instruct GPG agent which terminal window to display the password prompt.
 # Always the current window.
+# https://unix.stackexchange.com/questions/257061/gentoo-linux-gpg-encrypts-properly-a-file-passed-through-parameter-but-throws-i/257065#257065
 export GPG_TTY=$(tty)

@@ -219,9 +219,6 @@ brew_install_or_upgrade terminal-notifier
 # For programmable CLI menus
 brew_install_or_upgrade fzf
 
-# Java language server
-install_or_upgrade jdtls
-
 # For artwork
 
 # Gimp for image editing

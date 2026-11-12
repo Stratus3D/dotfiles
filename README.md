@@ -51,7 +51,6 @@ This is software that I use for my day-to-day work. All of this is installed via
 * [Vim](https://www.vim.org/) for text editing
 * [Tmux](https://tmux.github.io/) for terminal sessions and window panes
 * [Tmuxinator](https://github.com/tmuxinator/tmuxinator) for managing tmux sessions
-* [Ungoogled Chromium](https://github.com/Eloston/ungoogled-chromium)
 * [Z shell](http://zsh.sourceforge.net/) as my interactive shell
 
 MacOS Only

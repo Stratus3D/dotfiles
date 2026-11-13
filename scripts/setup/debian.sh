@@ -14,14 +14,6 @@ install_or_upgrade() {
 export DEBIAN_FRONTEND=noninteractive
 
 ###############################################################################
-# Purge bad packages that may be pre-installed
-###############################################################################
-
-# Remove chromium browser if it was installed with apt-get or snap
-sudo apt-get purge chromium-browser
-sudo snap remove chromium
-
-###############################################################################
 # Install packages with apt-get
 ###############################################################################
 
@@ -90,12 +82,6 @@ install_or_upgrade fonts-inconsolata
 
 # For documents
 install_or_upgrade fonts-cmu
-
-# Ungoogled Chromium (Ubuntu Focal)
-echo 'deb http://download.opensuse.org/repositories/home:/ungoogled_chromium/Ubuntu_Focal/ /' | sudo tee /etc/apt/sources.list.d/home-ungoogled_chromium.list > /dev/null
-curl -s 'https://download.opensuse.org/repositories/home:/ungoogled_chromium/Ubuntu_Focal/Release.key' | gpg --dearmor | sudo tee /etc/apt/trusted.gpg.d/home-ungoogled_chromium.gpg > /dev/null
-sudo apt-get update
-install_or_upgrade ungoogled-chromium
 
 # WxWidgets is needed for Erlang
 install_or_upgrade libwxgtk3.0-gtk3-dev libpng-dev

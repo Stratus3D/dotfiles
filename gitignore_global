@@ -68,3 +68,6 @@ callgrind.*
 
 # My custom files
 .no-tickets
+
+# Ignore Claude local settings files
+.claude/settings.local.json

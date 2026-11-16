@@ -99,13 +99,16 @@ brew_install_or_upgrade telnet
 # For building Erlang and Elixir, possibly other things
 brew_install_or_upgrade autoconf
 
-# For Ruby
+# For asdf-postgres
+brew install gcc zlib ossp-uuid icu4c
+
+# For Ruby, postgres, and other programs that use readline
 brew_install_or_upgrade readline
 
 # For various languages that use OpenSSL version 3
 brew_install_or_upgrade openssl
-brew unlink openssl && brew link openssl --force
 
+# For Ruby
 brew_install_or_upgrade libyaml
 
 # Visualization library

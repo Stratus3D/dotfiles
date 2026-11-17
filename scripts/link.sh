@@ -78,7 +78,7 @@ symlink() {
 
     if [ -e "$destination" ] || [ -L "$destination" ]; then
       echo "Removing $(basename "$destination") from $HOME"
-      rm "$destination";
+      rm -r "$destination";
     fi
 
     echo "Symlinking $destination -> $source"

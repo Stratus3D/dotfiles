@@ -15,3 +15,6 @@ endfunction
 command! -buffer -nargs=1 ElixirKeywordPrg call ElixirKeywordHelp()
 
 setlocal keywordprg=:ElixirKeywordPrg
+
+" Only use ALE completion, current buffer, and tags for auto complete
+setlocal complete=o,.,t,F,k

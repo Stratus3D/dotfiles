@@ -96,6 +96,9 @@ Plugin 'arecarn/vim-crunch'
 " Ultisnips for code snippet management
 Plugin 'SirVer/ultisnips'
 
+" Community-maintained code snippets repository
+Plugin 'honza/vim-snippets'
+
 " Easier movements, mapped to <Leader> <Plug>(easymotion-prefix)
 " On the fence about whether I should continue using easymotion or switch to
 " something simpler like

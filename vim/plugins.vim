@@ -34,10 +34,6 @@ Plugin 'elixir-editors/vim-elixir'
 " Golang
 Plugin 'fatih/vim-go'
 
-" Lua
-Plugin 'xolox/vim-misc' " required by vim-lua-ftplugin
-Plugin 'xolox/vim-lua-ftplugin'
-
 " SASS/SCSS/Less/CSS
 Plugin 'groenewege/vim-less'
 Plugin 'cakebaker/scss-syntax.vim'

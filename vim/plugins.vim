@@ -34,10 +34,7 @@ Plugin 'elixir-editors/vim-elixir'
 " Golang
 Plugin 'fatih/vim-go'
 
-" SASS/SCSS/CSS
-Plugin 'cakebaker/scss-syntax.vim'
-
-" For displaying for hexadecimal color codes inline as the vim background
+" CSS: For displaying for hexadecimal color codes inline as the vim background
 " color
 Plugin 'ap/vim-css-color'
 

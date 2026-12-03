@@ -22,11 +22,9 @@ Plugin 'christoomey/vim-titlecase'
 " Language
 " Erlang
 Plugin 'vim-erlang/vim-erlang-runtime'
-Plugin 'vim-erlang/vim-erlang-compiler'
 Plugin 'vim-erlang/vim-erlang-omnicomplete'
 Plugin 'vim-erlang/vim-erlang-tags'
 Plugin 'vim-erlang/vim-erlang-skeletons'
-
 
 " Elixir
 Plugin 'elixir-editors/vim-elixir'

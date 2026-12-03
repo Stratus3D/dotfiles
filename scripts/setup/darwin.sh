@@ -100,7 +100,10 @@ brew_install_or_upgrade telnet
 brew_install_or_upgrade autoconf
 
 # For asdf-postgres
-brew install gcc zlib ossp-uuid icu4c
+brew_install_or_upgrade gcc
+brew_install_or_upgrade zlib
+brew_install_or_upgrade ossp-uuid
+brew_install_or_upgrade icu4c
 
 # For Ruby, postgres, and other programs that use readline
 brew_install_or_upgrade readline

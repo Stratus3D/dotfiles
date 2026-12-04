@@ -22,7 +22,7 @@ DOTFILE_SCRIPTS_DIR=$DOTFILES_DIR/scripts
 if [ ! -d "$DOTFILES_DIR" ]; then
   if hash git 2>/dev/null; then
     echo "Git is already installed. Cloning repository..."
-    git clone ssh://git@github.com/Stratus3D/dotfiles.git "$DOTFILES_DIR"
+    git clone https://github.com/Stratus3D/dotfiles.git "$DOTFILES_DIR"
   else
     echo "Git is not installed. Downloading repository archive..."
     wget https://github.com/Stratus3D/dotfiles/archive/master.tar.gz
@@ -46,8 +46,6 @@ mkdir -p "$HOME/nobackup" # All files that shouldn't be backed up the normal way
 mkdir -p "$HOME/history" # Zsh and Bash history files
 mkdir -p "$HOME/erl_libs" # $ERL_LIBS directory
 mkdir -p "$HOME/devel"
-mkdir -p "$HOME/devel/src" # Go source directory
-mkdir -p "$HOME/devel/bin" # Go binary directory
 mkdir -p "$HOME/devel/archived" # Old projects
 mkdir -p "$HOME/Screenshots"
 mkdir -p "$HOME/audio"

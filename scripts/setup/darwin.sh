@@ -85,7 +85,7 @@ brew_install_or_upgrade universal-ctags
 
 # For screen sessions
 brew_install_or_upgrade tmux
-"$HOME/dotfiles/script/setup/tmux.sh"
+"$HOME/dotfiles/scripts/setup/tmux.sh"
 
 # For shell scripting
 brew_install_or_upgrade shellcheck

@@ -121,7 +121,7 @@ brew link graphviz
 brew_install_or_upgrade gnuplot
 
 # For manipulating tabular data on the command line
-install_or_upgrade miller
+brew_install_or_upgrade miller
 
 # Install command-line JSON processor
 brew_install_or_upgrade jq

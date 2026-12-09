@@ -137,7 +137,7 @@ brew_install_or_upgrade dict
 brew_install_or_upgrade navi
 
 # WxWidgets for Erlang
-brew_install_or_upgrade wxmac
+brew_install_or_upgrade wxwidgets
 
 # QCacheGrind for valgrind analysis
 brew_install_or_upgrade qcachegrind

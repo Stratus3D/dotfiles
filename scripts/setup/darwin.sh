@@ -207,6 +207,9 @@ brew_install_or_upgrade tika
 # For internet video and audio download
 brew_install_or_upgrade yt-dlp
 
+# Voice to text transcription
+brew install --cask handy
+
 # For graphics and file metadata on the command line
 
 # Install pastel for viewing and manipulating colors on the command line

@@ -122,7 +122,6 @@ asdf plugin add rebar https://github.com/Stratus3D/asdf-rebar.git
 asdf plugin add python https://github.com/danhper/asdf-python.git
 asdf plugin add nodejs https://github.com/asdf-vm/asdf-nodejs.git
 asdf plugin add yarn https://github.com/twuni/asdf-yarn.git
-asdf plugin add rust https://github.com/code-lever/asdf-rust.git
 asdf plugin add golang https://github.com/asdf-community/asdf-golang.git
 asdf plugin add bats https://github.com/timgluz/asdf-bats.git
 asdf plugin add shellcheck https://github.com/luizm/asdf-shellcheck.git

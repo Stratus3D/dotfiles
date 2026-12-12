@@ -138,13 +138,6 @@ defaults write com.apple.dock launchanim -bool false
 defaults write com.apple.dock mineffect -string "scale"
 
 ###############################################################################
-# Extras                                                                      #
-###############################################################################
-
-# Activate audible chime when power cable is plugged in.
-defaults write com.apple.PowerChime ChimeOnAllHardware -bool true; open /System/Library/CoreServices/PowerChime.app
-
-###############################################################################
 # Apply                                                                       #
 ###############################################################################
 

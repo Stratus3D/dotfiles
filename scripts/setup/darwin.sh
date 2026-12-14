@@ -68,6 +68,9 @@ brew_install_or_upgrade zsh
 # For version control
 brew_install_or_upgrade git
 
+# For nice git diffs
+brew_install_or_upgrade git-delta
+
 # For git commit stats
 brew_install_or_upgrade git-quick-stats
 

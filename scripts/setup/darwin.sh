@@ -233,12 +233,10 @@ brew_install_or_upgrade fzf
 # For artwork
 
 # Gimp for image editing
-brew_tap homebrew/cask
-brew cask install gimp
+brew install --cask gimp
 
 # Inkscape for vector graphics
-brew cask install xquartz
-brew cask install inkscape
+brew install --cask inkscape
 
 # For Hardware
 

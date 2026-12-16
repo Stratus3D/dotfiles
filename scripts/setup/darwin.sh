@@ -238,11 +238,6 @@ brew install --cask gimp
 # Inkscape for vector graphics
 brew install --cask inkscape
 
-# For Hardware
-
-# For programmable keyboard
-brew_install_or_upgrade vial
-
 # For software infrastructure
 
 # For declarative infrastructure

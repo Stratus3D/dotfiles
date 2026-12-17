@@ -245,6 +245,9 @@ brew_install_or_upgrade terraform
 brew_install_or_upgrade tflint
 brew_install_or_upgrade hashicorp/tap/terraform-ls
 
+# Dbeaver for databases
+brew install --cask dbeaver-community
+
 # For Kubernetes management
 brew_install_or_upgrade kubectl
 

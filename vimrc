@@ -545,12 +545,13 @@ set completefunc=UltiSnipsSnippetName
 let g:ale_fixers = {
 \  '*': ['remove_trailing_lines', 'trim_whitespace'],
 \  'elixir': ['mix_format'],
+\  'erlang': ['erlfmt'],
 \  'java': ['eclipselsp', 'google_java_format']
 \}
 
 " Enable specific linters for certain file types
 let g:ale_linters = {
-\  'erlang': ['dialyzer', 'erlc', 'erlfmt', 'elvis'],
+\  'erlang': ['dialyzer', 'erlc', 'elvis'],
 "\  'elixir': ['elixir-ls', 'credo'],
 \  'go': ['go build', 'staticcheck'],
 \  'java': ['eclipselsp', 'google_java_format', 'javac']

@@ -546,7 +546,7 @@ let g:ale_fixers = {
 \  '*': ['remove_trailing_lines', 'trim_whitespace'],
 \  'elixir': ['mix_format'],
 \  'erlang': ['erlfmt'],
-\  'java': ['eclipselsp', 'google_java_format']
+\  'java': ['google_java_format']
 \}
 
 " Enable specific linters for certain file types

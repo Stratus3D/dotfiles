@@ -158,6 +158,9 @@ install_or_upgrade pandoc
 # yt-dlp for video and audio download
 install_or_upgrade yt-dlp
 
+# Voice to text transcription
+install_or_upgrade handy-bin
+
 # The perl version of `rename` is better as it supports regex
 install_or_upgrade perl-rename
 
